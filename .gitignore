@@ -1,0 +1,5 @@
+# Keep data, credentials and checkpoints private.
+/*
+!/.gitignore
+!/README.md
+!/restore.py

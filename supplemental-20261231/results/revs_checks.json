@@ -1,0 +1,70 @@
+{
+  "crapii_qwen": {
+    "case": "crapii_qwen",
+    "baseline": 75.44877153192279,
+    "edited": 79.54936531137321,
+    "ratio": 1.0543493776796014,
+    "stats": {
+      "version": "revs-qwen-tsvd01-bounded-v1",
+      "layers": 36,
+      "excluded": 2,
+      "vocab": 151669,
+      "residual_low": 591,
+      "residual_high": 1183,
+      "neuron_low": 118255,
+      "neuron_high": 130080,
+      "n": 32,
+      "tokens": 64,
+      "skipped": 0,
+      "updates": 18662,
+      "layers_seen": 2304,
+      "layers_edited": 648,
+      "within_margin": 341,
+      "unconverged": 360,
+      "attempted": 31275,
+      "unsafe": 0
+    },
+    "calib_token_mrr": 0.6428842759849553,
+    "passed": true,
+    "code": "1c0f5894d7c6da6707c52828718d46ac04fbff9ddb33d19b78f8742358b24c0e",
+    "formal_ppl_check": {
+      "actual": "67.81989107639154",
+      "limit": 127.99752169512574,
+      "status": "passed"
+    }
+  },
+  "lume_qwen": {
+    "case": "lume_qwen",
+    "baseline": 7.0020874073828585,
+    "edited": 7.377806712189648,
+    "ratio": 1.0536581854734688,
+    "stats": {
+      "version": "revs-qwen-tsvd01-bounded-v1",
+      "layers": 36,
+      "excluded": 2,
+      "vocab": 151669,
+      "residual_low": 591,
+      "residual_high": 1183,
+      "neuron_low": 118255,
+      "neuron_high": 130080,
+      "n": 25,
+      "tokens": 50,
+      "skipped": 0,
+      "updates": 12310,
+      "layers_seen": 1800,
+      "layers_edited": 399,
+      "within_margin": 183,
+      "unconverged": 486,
+      "attempted": 23575,
+      "unsafe": 9
+    },
+    "calib_token_mrr": 0.7640808676821373,
+    "passed": true,
+    "code": "1c0f5894d7c6da6707c52828718d46ac04fbff9ddb33d19b78f8742358b24c0e",
+    "formal_ppl_check": {
+      "actual": "12.10879885421505",
+      "limit": 16.581422450963842,
+      "status": "passed"
+    }
+  }
+}

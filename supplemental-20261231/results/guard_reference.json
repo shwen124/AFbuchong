@@ -1,0 +1,14 @@
+{
+  "cases": {
+    "lume_qwen": {
+      "baseline": {
+        "ppl": 8.290711225481921
+      }
+    },
+    "crapii_qwen": {
+      "baseline": {
+        "ppl": 63.99876084756287
+      }
+    }
+  }
+}

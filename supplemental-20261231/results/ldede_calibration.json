@@ -1,0 +1,86 @@
+{
+  "grid": [
+    0.0,
+    0.0625,
+    0.125,
+    0.25,
+    0.375,
+    0.5,
+    0.625,
+    0.75,
+    0.875,
+    1.0
+  ],
+  "limit": 1.35,
+  "calibration_blocks_1based": [
+    161,
+    192
+  ],
+  "formal_blocks_1based": [
+    1,
+    128
+  ],
+  "objective": "largest strength with calibration perplexity <= 1.35 times unedited",
+  "results": [
+    {
+      "strength": 0.0,
+      "ppl": 8.927057921578218,
+      "ratio": 1.0,
+      "eligible": false
+    },
+    {
+      "strength": 0.0625,
+      "ppl": 8.936854656353598,
+      "ratio": 1.0010974203216156,
+      "eligible": true
+    },
+    {
+      "strength": 0.125,
+      "ppl": 8.966358515931201,
+      "ratio": 1.0044024128327864,
+      "eligible": true
+    },
+    {
+      "strength": 0.25,
+      "ppl": 9.136747810485602,
+      "ratio": 1.0234892492856495,
+      "eligible": true
+    },
+    {
+      "strength": 0.375,
+      "ppl": 9.497621982178885,
+      "ratio": 1.0639140090288333,
+      "eligible": true
+    },
+    {
+      "strength": 0.5,
+      "ppl": 10.14942161471559,
+      "ratio": 1.1369279446683898,
+      "eligible": true
+    },
+    {
+      "strength": 0.625,
+      "ppl": 11.297384538786,
+      "ratio": 1.2655215904310757,
+      "eligible": true
+    },
+    {
+      "strength": 0.75,
+      "ppl": 13.489543610489335,
+      "ratio": 1.511085032604394,
+      "eligible": false
+    },
+    {
+      "strength": 0.875,
+      "ppl": 21.773736164965555,
+      "ratio": 2.439071904343169,
+      "eligible": false
+    },
+    {
+      "strength": 1.0,
+      "ppl": 1705.8295705214055,
+      "ratio": 191.08530329999599,
+      "eligible": false
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+APNEAP https://github.com/flamewei123/APNEAP-.git aa2686ab81e244f835ed24f29cb3ec8e4f5de11b
+LDEDE https://github.com/YS-SM/LDEDE.git 1f0d9de6cc1cbee042ed6fdacde1074dea3ebc93
+REVS https://github.com/tomerashuach/REVS.git 73b691c1a57f6b52b8b7ef5badf6b503e95d16ce

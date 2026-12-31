@@ -1,0 +1,88 @@
+{
+  "jobs": [
+    {
+      "case": "api4_llama",
+      "method": "ldede"
+    },
+    {
+      "case": "api4_llama",
+      "method": "revs_edit"
+    },
+    {
+      "case": "api4_llama",
+      "method": "pane"
+    },
+    {
+      "case": "crapii_llama",
+      "method": "ldede"
+    },
+    {
+      "case": "crapii_llama",
+      "method": "revs_edit"
+    },
+    {
+      "case": "crapii_llama",
+      "method": "pane"
+    },
+    {
+      "case": "crapii_ministral",
+      "method": "ldede"
+    },
+    {
+      "case": "crapii_ministral",
+      "method": "revs_edit"
+    },
+    {
+      "case": "crapii_ministral",
+      "method": "pane"
+    },
+    {
+      "case": "crapii_qwen",
+      "method": "ldede"
+    },
+    {
+      "case": "crapii_qwen",
+      "method": "revs_edit"
+    },
+    {
+      "case": "crapii_qwen",
+      "method": "pane"
+    },
+    {
+      "case": "lume_llama",
+      "method": "ldede"
+    },
+    {
+      "case": "lume_llama",
+      "method": "revs_edit"
+    },
+    {
+      "case": "lume_llama",
+      "method": "pane"
+    },
+    {
+      "case": "lume_ministral",
+      "method": "ldede"
+    },
+    {
+      "case": "lume_ministral",
+      "method": "revs_edit"
+    },
+    {
+      "case": "lume_ministral",
+      "method": "pane"
+    },
+    {
+      "case": "lume_qwen",
+      "method": "ldede"
+    },
+    {
+      "case": "lume_qwen",
+      "method": "revs_edit"
+    },
+    {
+      "case": "lume_qwen",
+      "method": "pane"
+    }
+  ]
+}
